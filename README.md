@@ -16,6 +16,6 @@ The code itself features:
 3. Exposes a solidity test suite that evaluates remove operation on edge cases.
 4. Presents custom event and error handling.
 
-### Disclaimer.
+### Disclaimer:
 
-This repository is a test-only repository where solidity array operations are being explored. Code written on test cases may cause buggy behaviour due to storage value replacement during executions. Is made only for educational purpouses and it is not a ready-to-copy production-viable source code.
+This repository is a test-only repository where solidity array operations are being explored. Code written on test cases may cause buggy behaviour due to storage value replacement during concurrent executions. Is made only for educational purpouses and it is not a ready-to-copy production-viable source code.
